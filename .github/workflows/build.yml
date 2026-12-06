@@ -16,7 +16,6 @@ jobs:
           cache: maven
       - run: mvn -B package -f SomeFolder/pom.xml
 path: SomeFolder/target/*.jar
-      - uses: actions/upload-artifact@v4
         with:
           name: Faceoff-jar
           path: target/*.jar
